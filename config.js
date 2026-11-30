@@ -28,8 +28,8 @@ window.CONFIG = {
   },
   "contagem": {
     "dataEvento": "2027-05-28T19:19:00-03:00",
-    "corNumero": "#53623d",
-    "corLegenda": "#53623d"
+    "corNumero": "#9673B9",
+    "corLegenda": "#9673B9"
   },
   "textos": {
     "abrir": "Toque para abrir",
